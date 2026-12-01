@@ -122,12 +122,22 @@ export const commits: Commit[] = [
     href: "/work/farmsync",
   },
   {
+    hash: "b72c5e1",
+    branch: "main",
+    date: "2026",
+    title: "Independent developer",
+    detail:
+      "Built a Python file gateway that converts EDI messages to JSON, calls a REST API and stores the responses as JSON files. Also produces Tamil short-form videos for a life-coaching brand with AI video generation and Remotion.",
+    tags: ["Python", "REST APIs", "Remotion"],
+  },
+  {
     hash: "f0e9d8c",
     branch: "main",
-    date: "Oct 2026",
-    title: "HEAD: third year",
-    detail: "Third year of the B.E., and open to internships.",
-    tags: ["open to internships"],
+    date: "Nov 2026",
+    title: "HEAD: Flutter intern at Creo",
+    detail:
+      "Building Creo's agency admin app in Flutter: 19 screens covering clients, invoices, tasks, team workload, leave, content review and support, with 13 widget and flow tests. Every change goes through a reviewed pull request.",
+    tags: ["Flutter", "widget tests", "pull requests"],
   },
   {
     hash: "0000000",
@@ -143,7 +153,7 @@ export const commits: Commit[] = [
 export const timelineLabels = {
   title: "Timeline",
   description:
-    "Aakash's path so far as a git log: the B.E. at Rajalakshmi Institute of Technology, projects, wins and club roles.",
+    "Aakash's path so far as a git log: the B.E. at Rajalakshmi Institute of Technology, work, projects, wins and club roles.",
   prompt: "$",
   logCommand: "git log --graph --all --oneline",
   steps: "commits",

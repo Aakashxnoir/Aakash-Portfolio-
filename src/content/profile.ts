@@ -12,7 +12,7 @@ export const profile: {
     { em: "actually works" },
     ", and I rarely leave a problem alone once it has my attention.",
   ],
-  body: "On paper, I'm a third-year CS student in Chennai who works across web, machine learning and quantum optimization, and leads the technical side of my college's mathematics club. Off paper, I'm usually building a game, or losing to one.",
+  body: "On paper, I'm a third-year CS student in Chennai and a Flutter intern at Creo. I work across web, machine learning and quantum optimization, and lead the technical side of my college's mathematics club. Off paper, I'm usually building a game, or losing to one.",
   portrait: {
     src: "/images/aakash.jpg",
     alt: "Aakash Buddha Kannan in a black sweater, smiling and looking to the side, in front of a carved stone wall",
@@ -20,6 +20,11 @@ export const profile: {
 };
 
 export const roles: { title: string; body: string; tags: string[] }[] = [
+  {
+    title: "Flutter intern at Creo",
+    body: "Since Nov 2026 I've been building Creo's agency admin app in Flutter: 19 screens covering clients, invoices, tasks, team workload, leave, content review and support. I wrote 13 widget and flow tests, and every change goes through a reviewed GitHub pull request.",
+    tags: ["Flutter", "Widget tests", "GitHub"],
+  },
   {
     title: "Full-stack builder",
     body: "React and Next.js front ends on Spring Boot, FastAPI and Express back ends, with PostgreSQL, MySQL and Supabase. Shipped RIT Digital Twin, Sevagan and Infinitus.",
@@ -89,7 +94,10 @@ export const stack = {
     { label: "ML/Quantum", items: ["LightGBM", "PennyLane (QUBO formulations)"] },
     { label: "Data", items: ["PostgreSQL", "MySQL", "SQLite", "Supabase", "Firebase/Firestore"] },
     { label: "Web3", items: ["Solidity", "Hardhat"] },
-    { label: "Tools", items: ["Git", "Docker", "Maven", "Vercel", "Render", "Godot 4"] },
+    {
+      label: "Tools",
+      items: ["Git", "Docker", "CI/CD", "Linux", "Maven", "Vercel", "Render", "Remotion", "Godot 4"],
+    },
   ],
 } as const;
 

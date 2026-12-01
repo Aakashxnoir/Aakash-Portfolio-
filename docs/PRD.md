@@ -101,14 +101,14 @@ Blog, CMS, login, contact form backend (`mailto:` only), analytics beyond Vercel
 - **Privacy:** no phone number, birthday or private socials anywhere on the site.
 
 ## 8. Content (source of truth)
-Sources: résumé (`public/Aakash_Buddha_Kannan_Resume.pdf`), his Obsidian vault (`Aakash/Me/`, `Aakash/JARVIS/`), his public GitHub, and the approved v2 copy.
+Sources: résumé (`public/Aakash_Buddha_Kannan_Resume.pdf`), his CV of 27 Nov 2026 (`~/Documents/Aakash/HENNGE/`, for Creo and independent work), his Obsidian vault (`Aakash/Me/`, `Aakash/JARVIS/`), his public GitHub, and the approved v2 copy.
 
 ### Identity
 - Name: Aakash Buddha Kannan · Handle: Aakashxnoir · Location: Chennai, India
 - Email: aakashb.kannan@gmail.com
 - LinkedIn: https://www.linkedin.com/in/aakashbuddhakannan
 - GitHub: https://github.com/Aakashxnoir
-- Résumé: `/Aakash_Buddha_Kannan_Resume.pdf`
+- Résumé: `/Aakash_Buddha_Kannan_Resume.pdf`, printed from `docs/resume/Aakash_Buddha_Kannan_Resume.html` (his 27 Nov 2026 CV without the phone number; decision, 1 Dec 2026). To regenerate: `google-chrome-stable --headless=new --no-pdf-header-footer --print-to-pdf=public/Aakash_Buddha_Kannan_Resume.pdf docs/resume/Aakash_Buddha_Kannan_Resume.html`
 - Status: `OPEN TO INTERNSHIPS`
 
 ### Desktop
@@ -123,11 +123,12 @@ B.E. Computer Science, Rajalakshmi Institute of Technology, Chennai. Sep 2024 to
 
 ### About
 - Statement: "I build things to see whether the idea *actually works*, and I rarely leave a problem alone once it has my attention."
-- Body: "On paper, I'm a third-year CS student in Chennai who works across web, machine learning and quantum optimization, and leads the technical side of my college's mathematics club. Off paper, I'm usually building a game, or losing to one."
+- Body: "On paper, I'm a third-year CS student in Chennai and a Flutter intern at Creo. I work across web, machine learning and quantum optimization, and lead the technical side of my college's mathematics club. Off paper, I'm usually building a game, or losing to one."
 - Portrait: `public/images/aakash.jpg`; the desktop uses a background-removed cut of it in natural colour (`public/images/portrait.png`).
 - Outside work: Languages: Tamil, English, Sourashtra, learning Spanish · Sport: volleyball, spiker, played for his school · Games: competitive F1 racing games, and building his own
 
 ### Profile roles
+0. **Flutter intern at Creo.** Since Nov 2026, building Creo's agency admin app in Flutter: 19 screens covering clients, invoices, tasks, team workload, leave, content review and support; 13 widget and flow tests; every change through a reviewed GitHub pull request. Tags: Flutter, Widget tests, GitHub
 1. **Full-stack builder.** React and Next.js front ends on Spring Boot, FastAPI and Express back ends, with PostgreSQL, MySQL and Supabase. Shipped RIT Digital Twin, Sevagan and Infinitus. Tags: React, Next.js, Spring Boot, FastAPI, Express, PostgreSQL
 2. **ML and quantum.** In FarmSync, LightGBM predicts yields and a 12-qubit QUBO pipeline in PennyLane ranks crop sequences. Tags: LightGBM, PennyLane, QUBO, Python
 3. **Agent builder.** CHENG, his desktop voice assistant, runs Claude Code through the Claude Agent SDK, drives his own browser behind a permission gate and keeps memory in an Obsidian vault. Tags: Claude Agent SDK, WebSockets, MediaPipe, Node.js
@@ -160,7 +161,8 @@ Dates are shown only as precisely as the source gives them. Within 2026, project
 | build | Aug 2026 | CHENG | First build of his desktop voice assistant |
 | build | 2026 | Infinitus | The mathematics club's platform |
 | build | 2026 | FarmSync | Quantum-AI crop advisor |
-| main | Oct 2026 | HEAD: third year | Open to internships |
+| main | 2026 | Independent developer | Python gateway converting EDI messages to JSON for a REST API; Tamil short-form videos for a life-coaching brand with AI video generation and Remotion |
+| main | Nov 2026 | HEAD: Flutter intern at Creo | Agency admin app in Flutter, 19 screens, 13 widget and flow tests, reviewed pull requests |
 | main | May 2028 | B.E. completes | Expected (shown dashed) |
 
 ### Recognition
@@ -177,7 +179,7 @@ Dates are shown only as precisely as the source gives them. Within 2026, project
 - ML and quantum: LightGBM, PennyLane (QUBO formulations)
 - Data: PostgreSQL, MySQL, SQLite, Supabase, Firebase/Firestore
 - Web3: Solidity, Hardhat
-- Tools: Git, Docker, Maven, Vercel, Render, Godot 4
+- Tools: Git, Docker, CI/CD, Linux, Maven, Vercel, Render, Remotion, Godot 4
 
 ### Contact
 - Heading: "Have a problem worth *solving?* File it with me."
