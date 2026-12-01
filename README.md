@@ -18,6 +18,8 @@ It's the portfolio of **Aakash Buddha Kannan**, a third-year computer science
 student in Chennai who builds full-stack, machine learning and
 quantum-optimization products. **He's open to internships.**
 
+**Live:** [aakash-portfolio-navy.vercel.app](https://aakash-portfolio-navy.vercel.app)
+
 The site is his own operating system, **NOIR/OS**. On the first visit a boot
 log counts to 100 as the page really loads, then the screen opens onto a
 desktop: a menu bar with a live Chennai clock, four numbered apps in the

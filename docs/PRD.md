@@ -190,4 +190,4 @@ Dates are shown only as precisely as the source gives them. Within 2026, project
 - [ ] Role and team size per project
 - [ ] Screenshots or short clips per project; Problem and Outcome lines, if he wants them
 - [x] Whether the public résumé PDF keeps his phone number: no (decision, 28 Oct 2026). The copy with the number goes only to applications.
-- [ ] A domain (for `NEXT_PUBLIC_SITE_URL`)
+- [x] Site address: https://aakash-portfolio-navy.vercel.app (decision, 1 Dec 2026). A custom domain later only needs `NEXT_PUBLIC_SITE_URL`.

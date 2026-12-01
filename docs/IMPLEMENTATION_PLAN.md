@@ -70,7 +70,7 @@ Done (13 Oct 2026).
 ## Stage 4: Polish, performance, deploy
 - [x] Lighthouse desktop 90+ on every route; no console errors (13 Oct 2026: 100 / 100 / 100 / 100 on all six routes, LCP 0.6 to 0.8s)
 - [x] Contrast check in all phosphors (lowest pair 5.2:1); keyboard pass
-- [ ] GitHub repo, Vercel, `NEXT_PUBLIC_SITE_URL` (waiting on Aakash: push, Vercel project, domain)
+- [x] GitHub repo, Vercel, site URL: live at https://aakash-portfolio-navy.vercel.app (1 Dec 2026)
 
 ---
 
